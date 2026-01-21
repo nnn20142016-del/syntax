@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="موقع تعليمي متخصص لمادة Syntax - النحو الإنجليزي للسنة الثالثة قسم الترجمة">
+  <meta name="keywords" content="syntax، نحو، ترجمة، تعليم، لغة إنجليزية">
+  <title>مادة Syntax - النحو الإنجليزي</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- ============================================
+       الرأس والتنقل
+       ============================================ -->
+  <header>
+    <div class="container">
+      <div class="header-content">
+        <div class="logo">
+          <span class="logo-icon">📚</span>
+          <span>Syntax Course</span>
+        </div>
+        <nav>
+          <ul>
+            <li><a href="#lessons">الدروس</a></li>
+            <li><a href="#about">عن المقرر</a></li>
+            <li><a href="#contact">تواصل</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============================================
+       قسم البطل
+       ============================================ -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-text">
+          <p class="subtitle">مرحباً بك في</p>
+          <h1>مادة Syntax</h1>
+          <p class="subtitle" style="color: var(--accent-secondary); margin-bottom: var(--spacing-lg);">النحو الإنجليزي المتقدم</p>
+          <p>موقع تعليمي شامل لطلاب السنة الثالثة قسم الترجمة. يتضمن شرح مفصل لقواعد النحو الإنجليزي من الكتاب المعتمد مع مصادر فيديو عربية متعددة وملفات PDF قابلة للتحميل.</p>
+          <div class="hero-buttons">
+            <button class="btn btn-primary" onclick="smoothScroll('#lessons')">ابدأ التعلم</button>
+            <button class="btn btn-secondary" onclick="smoothScroll('#about')">عن المقرر</button>
+          </div>
+        </div>
+        <div class="hero-image">
+          <svg viewBox="0 0 400 300" style="width: 100%; height: auto;">
+            <defs>
+              <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" style="stop-color:#00d4ff;stop-opacity:1" />
+                <stop offset="100%" style="stop-color:#ff6b9d;stop-opacity:1" />
+              </linearGradient>
+            </defs>
+            <rect width="400" height="300" fill="#1a1a1a"/>
+            <circle cx="200" cy="150" r="80" fill="url(#grad1)" opacity="0.3"/>
+            <circle cx="150" cy="100" r="60" fill="#00d4ff" opacity="0.2"/>
+            <circle cx="250" cy="200" r="70" fill="#ff6b9d" opacity="0.2"/>
+            <text x="200" y="160" font-size="60" fill="#00d4ff" text-anchor="middle" font-weight="bold">S</text>
+            <text x="200" y="160" font-size="40" fill="#ff6b9d" text-anchor="middle" dy="1.3em">Syntax</text>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       قسم الإحصائيات
+       ============================================ -->
+  <section style="padding: var(--spacing-2xl) 0; background-color: var(--bg-secondary); border-bottom: 2px solid var(--accent-primary);">
+    <div class="container">
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: var(--spacing-lg); text-align: center;">
+        <div>
+          <div style="font-size: 2.5rem; font-weight: 700; color: var(--accent-primary); margin-bottom: var(--spacing-md);">6</div>
+          <div style="color: var(--text-secondary); font-weight: 600;">دروس شاملة</div>
+        </div>
+        <div>
+          <div style="font-size: 2.5rem; font-weight: 700; color: var(--accent-secondary); margin-bottom: var(--spacing-md);">12+</div>
+          <div style="color: var(--text-secondary); font-weight: 600;">فيديوهات عربية</div>
+        </div>
+        <div>
+          <div style="font-size: 2.5rem; font-weight: 700; color: var(--accent-tertiary); margin-bottom: var(--spacing-md);">6</div>
+          <div style="color: var(--text-secondary); font-weight: 600;">ملفات PDF</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       قسم البحث
+       ============================================ -->
+  <section style="padding: var(--spacing-2xl) 0; background-color: var(--bg-secondary); border-bottom: 2px solid var(--accent-primary);">
+    <div class="container">
+      <div style="margin-bottom: var(--spacing-lg);">
+        <input 
+          type="text" 
+          class="search-input" 
+          placeholder="ابحث عن درس..." 
+          style="width: 100%; padding: var(--spacing-md); background-color: var(--bg-dark); border: 2px solid var(--accent-primary); border-radius: 6px; color: var(--text-primary); font-family: 'Cairo', sans-serif; font-size: 1rem;"
+        >
+      </div>
+      
+      <div class="search-results"></div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       قسم الدروس
+       ============================================ -->
+  <section class="units-section" id="lessons">
+    <div class="container">
+      <div class="section-header">
+        <p class="subtitle">المحتوى التعليمي</p>
+        <h2>الدروس الدراسية</h2>
+        <p style="color: var(--text-secondary); margin-top: var(--spacing-md);">اختر الدرس الذي تريد دراسته وابدأ رحلتك التعليمية</p>
+      </div>
+      
+      <div class="lessons-grid">
+        <!-- سيتم ملء هذا من JavaScript -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       قسم معلومات المقرر
+       ============================================ -->
+  <section style="padding: var(--spacing-2xl) 0; background-color: var(--bg-dark);" id="about">
+    <div class="container">
+      <h2 style="text-align: center; margin-bottom: var(--spacing-2xl);">عن مادة Syntax</h2>
+      
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: var(--spacing-lg);">
+        <div style="background-color: var(--bg-secondary); padding: var(--spacing-lg); border-radius: 8px; border-right: 4px solid var(--accent-primary);">
+          <h3 style="color: var(--accent-primary); margin-bottom: var(--spacing-md);">📖 المحتوى</h3>
+          <p style="color: var(--text-secondary);">شرح مفصل لقواعد النحو الإنجليزي من الكتاب المعتمد "An Introduction to Syntax" من الصفحة 1 إلى 34 مع تقسيم منظم لكل موضوع.</p>
+        </div>
+        
+        <div style="background-color: var(--bg-secondary); padding: var(--spacing-lg); border-radius: 8px; border-right: 4px solid var(--accent-secondary);">
+          <h3 style="color: var(--accent-secondary); margin-bottom: var(--spacing-md);">🎥 الفيديوهات</h3>
+          <p style="color: var(--text-secondary);">فيديوهات تعليمية عربية من مصادر موثوقة تشرح كل درس بطريقة واضحة وسهلة الفهم.</p>
+        </div>
+        
+        <div style="background-color: var(--bg-secondary); padding: var(--spacing-lg); border-radius: 8px; border-right: 4px solid var(--accent-tertiary);">
+          <h3 style="color: var(--accent-tertiary); margin-bottom: var(--spacing-md);">📥 ملفات PDF</h3>
+          <p style="color: var(--text-secondary);">ملخصات وملفات PDF قابلة للتحميل لكل درس لتسهيل المراجعة والدراسة.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       التذييل
+       ============================================ -->
+  <footer id="contact">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h4>عن الموقع</h4>
+          <p>موقع تعليمي متخصص لمادة Syntax مصمم لطلاب السنة الثالثة قسم الترجمة. يوفر محتوى شامل وموارد تعليمية متنوعة.</p>
+        </div>
+        
+        <div class="footer-section">
+          <h4>الروابط السريعة</h4>
+          <ul>
+            <li><a href="#lessons">الدروس الدراسية</a></li>
+            <li><a href="#about">معلومات المقرر</a></li>
+            <li><a href="#contact">تواصل معنا</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-section">
+          <h4>تواصل معنا</h4>
+          <ul>
+            <li><a href="https://www.instagram.com/s2a2222" target="_blank">📱 Instagram: @s2a2222</a></li>
+            <li><a href="https://t.me/s2a22" target="_blank">💬 Telegram: @s2a22</a></li>
+            <li><a href="mailto:contact@syntax-course.com">📧 البريد الإلكتروني</a></li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2026 مادة Syntax - جميع الحقوق محفوظة © <strong>s2a22</strong></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
