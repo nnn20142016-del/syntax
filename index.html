@@ -69,20 +69,20 @@
   <!-- ============================================
        قسم الإحصائيات
        ============================================ -->
-  <section style="padding: var(--spacing-2xl) 0; background-color: var(--bg-secondary); border-bottom: 2px solid var(--accent-primary);">
+  <section class="stats-section">
     <div class="container">
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: var(--spacing-lg); text-align: center;">
-        <div>
-          <div style="font-size: 2.5rem; font-weight: 700; color: var(--accent-primary); margin-bottom: var(--spacing-md);">6</div>
-          <div style="color: var(--text-secondary); font-weight: 600;">دروس شاملة</div>
+      <div class="stats-grid">
+        <div class="stat-item">
+          <div class="stat-number">6</div>
+          <div class="stat-label">دروس شاملة</div>
         </div>
-        <div>
-          <div style="font-size: 2.5rem; font-weight: 700; color: var(--accent-secondary); margin-bottom: var(--spacing-md);">12+</div>
-          <div style="color: var(--text-secondary); font-weight: 600;">فيديوهات عربية</div>
+        <div class="stat-item">
+          <div class="stat-number">12+</div>
+          <div class="stat-label">فيديوهات عربية</div>
         </div>
-        <div>
-          <div style="font-size: 2.5rem; font-weight: 700; color: var(--accent-tertiary); margin-bottom: var(--spacing-md);">6</div>
-          <div style="color: var(--text-secondary); font-weight: 600;">ملفات PDF</div>
+        <div class="stat-item">
+          <div class="stat-number">6</div>
+          <div class="stat-label">ملفات PDF</div>
         </div>
       </div>
     </div>
@@ -91,18 +91,20 @@
   <!-- ============================================
        قسم البحث
        ============================================ -->
-  <section style="padding: var(--spacing-2xl) 0; background-color: var(--bg-secondary); border-bottom: 2px solid var(--accent-primary);">
+  <section class="search-section" style="padding: var(--spacing-2xl) 0; background-color: var(--bg-secondary); border-bottom: 2px solid var(--accent-primary);">
     <div class="container">
-      <div style="margin-bottom: var(--spacing-lg);">
-        <input 
-          type="text" 
-          class="search-input" 
-          placeholder="ابحث عن درس..." 
-          style="width: 100%; padding: var(--spacing-md); background-color: var(--bg-dark); border: 2px solid var(--accent-primary); border-radius: 6px; color: var(--text-primary); font-family: 'Cairo', sans-serif; font-size: 1rem;"
-        >
+      <div class="search-container">
+        <div style="margin-bottom: var(--spacing-lg);">
+          <input 
+            type="text" 
+            class="search-input" 
+            placeholder="ابحث عن درس..." 
+            style="width: 100%; padding: var(--spacing-md); background-color: var(--bg-dark); border: 2px solid var(--accent-primary); border-radius: 6px; color: var(--text-primary); font-family: 'Cairo', sans-serif; font-size: 1rem;"
+          >
+        </div>
+        
+        <div class="search-results"></div>
       </div>
-      
-      <div class="search-results"></div>
     </div>
   </section>
 
